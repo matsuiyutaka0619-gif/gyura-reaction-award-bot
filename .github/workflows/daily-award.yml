@@ -2,8 +2,8 @@ name: Daily Reaction Award
 
 on:
   schedule:
-    # 05:05 JST, away from the top-of-hour queue peak.
-    - cron: "5 20 * * *"
+    # 13:37 JST, away from the top-of-hour queue peak.
+    - cron: "37 4 * * *"
   workflow_dispatch:
 
 jobs:
